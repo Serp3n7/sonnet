@@ -1,0 +1,15 @@
+<!-- Compact battery widget: one row of rings with percentages; tap opens Buds. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="10dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:id="@+id/widget_cell_left" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="horizontal" android:gravity="center">
+        <ImageView android:id="@+id/widget_ring_left" android:layout_width="34dp" android:layout_height="34dp" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/widget_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="—" android:textColor="@color/w_text" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_cell_right" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="horizontal" android:gravity="center">
+        <ImageView android:id="@+id/widget_ring_right" android:layout_width="34dp" android:layout_height="34dp" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/widget_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="—" android:textColor="@color/w_text" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_cell_case" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="horizontal" android:gravity="center">
+        <ImageView android:id="@+id/widget_ring_case" android:layout_width="34dp" android:layout_height="34dp" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/widget_case" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="—" android:textColor="@color/w_text" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" />
+    </LinearLayout>
+</LinearLayout>

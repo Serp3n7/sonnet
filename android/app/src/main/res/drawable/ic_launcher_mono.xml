@@ -1,0 +1,9 @@
+<!-- Themed-icon layer (Android 13+): the case silhouette in one colour. The launcher tints it to
+     the user's wallpaper colours; the lid seam and the LED are cut out (even-odd) so the case
+     keeps its details in a single tone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M34,50a12,12 0,0 1,12 -12h16a12,12 0,0 1,12 12v10a10,10 0,0 1,-10 10h-20a10,10 0,0 1,-10 -10z
+                          M34,48.6h40v2.2h-40z
+                          M54,57m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0z" />
+</vector>

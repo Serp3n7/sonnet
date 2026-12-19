@@ -1,0 +1,7 @@
+<resources>
+    <color name="w_bg">#FFFFFF</color>
+    <color name="w_fill">#F2F2F7</color>
+    <color name="w_text">#000000</color>
+    <color name="w_text2">#993C3C43</color>
+    <color name="w_blue">#007AFF</color>
+</resources>

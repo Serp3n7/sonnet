@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "moondrop-space-travel-2-ultra",
+  "brand": "Moondrop",
+  "name": "Space Travel 2 Ultra",
+  "status": "unverified",
+  "match": {
+    "names": [
+      "space travel 2 ultra"
+    ]
+  },
+  "transport": {
+    "type": "rfcomm",
+    "uuid": "00001107-D102-11E1-9B23-00025B00A5A5"
+  },
+  "codec": {
+    "type": "gaia_v3",
+    "vendor": 29,
+    "version": 1
+  },
+  "battery": {
+    "discover": {
+      "request": {
+        "feature": 13,
+        "command": 0
+      },
+      "report": {
+        "feature": 13,
+        "command": 0
+      }
+    },
+    "request": {
+      "feature": 13,
+      "command": 1,
+      "payload": "{ids}"
+    },
+    "pollSeconds": 60,
+    "report": {
+      "feature": 13,
+      "command": 1
+    },
+    "format": "id_level_pairs",
+    "ids": {
+      "left": 1,
+      "right": 2,
+      "case": 3,
+      "single": 0
+    }
+  },
+  "anc": {
+    "modes": {
+      "off": 0,
+      "adaptive": 3,
+      "transparency": 2,
+      "deepAnc": 1
+    },
+    "set": {
+      "feature": 33,
+      "command": 4,
+      "payload": "{mode}"
+    },
+    "get": {
+      "feature": 33,
+      "command": 3
+    },
+    "reports": [
+      {
+        "feature": 33,
+        "command": 3,
+        "type": "response",
+        "offset": 0
+      },
+      {
+        "feature": 33,
+        "command": 1,
+        "type": "notification",
+        "offset": 0
+      }
+    ]
+  },
+  "contributors": [
+    "Buds maintainers"
+  ],
+  "notes": "Recovered statically from the Moondrop app 2.28.0c (GAIA v3, vendor 0x001D, battery feature 13, ANC V3 feature 33). Not yet confirmed on hardware: frame version byte and the ANC mode values. Battery follows the Moondrop app: command 0 lists the supported battery ids, then command 1 requests those ids."
+}

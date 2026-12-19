@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "profiles": [
+    "moondrop-space-travel-2-ultra.json"
+  ],
+  "wanted": [
+    "Moondrop Pill 2", "Moondrop Pill", "Moondrop Rays", "Moondrop Marigold", "Moondrop Evo 2",
+    "Moondrop Flash", "Moondrop Bolero", "Moondrop Edge 2", "Moondrop MM3A", "Moondrop X"
+  ]
+}
